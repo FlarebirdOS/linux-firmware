@@ -19,8 +19,8 @@ pkgname=(
   linux-firmware-realtek
 )
 pkgbase=linux-firmware
-pkgver=20250808
-pkgrel=1
+pkgver=20251011
+pkgrel=2
 pkgdesc="Firmware files for Linux"
 arch=('x86_64')
 url="https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git"
@@ -32,7 +32,7 @@ makedepends=(
 )
 options=('!strip')
 source=(https://cdn.kernel.org/pub/linux/kernel/firmware/${pkgbase}-${pkgver}.tar.xz)
-sha256sums=(c029551b45a15926c9d7a5df1a0b540044064f19157c57fc11d91fd0aade837f)
+sha256sums=(b6c9a9c112b88417d985b87d6521b677fa2fa0d5d7ee5219c76dc8ca66945ad3)
 build() {
     cd ${pkgbase}-${pkgver}
 
